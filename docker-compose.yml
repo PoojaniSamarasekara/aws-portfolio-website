@@ -3,7 +3,7 @@ services:
     image: yasandara/poojani-portfolio:latest
     container_name: poojani-portfolio
     ports:
-      - "8080:80"
+      - "8081:80"
     volumes:
       - ./site:/usr/share/nginx/html:ro
     networks:
