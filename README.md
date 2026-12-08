@@ -24,7 +24,8 @@ The website introduces my technical background, skills, projects and contact inf
 6. Verified that the deployed portfolio website was accessible.
 
 ## Live Website URL
-[Insert your working AWS website URL here]
+
+[Visit My Portfolio Website](http://poojani-portfolio-assets-2026.s3-website-ap-southeast-2.amazonaws.com/)
 
 ## Security Practices
 - Used IAM roles and permissions to manage AWS access.
